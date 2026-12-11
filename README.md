@@ -1,4 +1,4 @@
-# Hi, I'm Yanis 🥷
+ # Hi, I'm Yanis 🥷
 
     **GenAI & Full-Stack Engineer** · Bordeaux, France 🇫🇷
     🌐 Portfolio: **https://yanismohamed.dev** · 💼 **[LinkedIn](https://www.linkedin.com/in/yanis-mohamed/)**
@@ -18,3 +18,7 @@
     - **[Portfolio & Architecture](https://yanismohamed.dev)** — Interactive Astro/TS portfolio with live multi-agent build sequence
     - **[Qltur-G](https://qltur-g.yanismohamed.dev)** — Real-time multiplayer trivia powered by Claude Haiku
     - **[Frappe](https://frappe.yanismohamed.dev)** — Live multiplayer WebSocket typing race
+
+    ---
+
+    *Always learning. Always building.*
