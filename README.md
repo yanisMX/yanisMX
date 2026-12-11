@@ -1,4 +1,4 @@
- # Hi, I'm Yanis 🥷
+# Hi, I'm Yanis 🥷
 
     **GenAI & Full-Stack Engineer** · Bordeaux, France 🇫🇷
     🌐 Portfolio: **https://yanismohamed.dev** · 💼 **[LinkedIn](https://www.linkedin.com/in/yanis-mohamed/)**
